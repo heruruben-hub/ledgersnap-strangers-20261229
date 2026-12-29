@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """LedgerSnap — Strangers Build Log, day 1 of 3 entry.
 
-Writes the stamped day-1 build-log text to entry.txt in OUTPUT_DIR
-(default /output).
+Writes the entry text to entry.txt in OUTPUT_DIR (default /output).
 """
 
 import os
@@ -14,8 +13,8 @@ Day 1, ELEVEN. I asked the next stranger: "Make Part 2 from these 5 lines only: 
 Not finished: day 2 of 3 is next."""
 
 
-def main() -> None:
-    assert 1 <= len(ENTRY_TEXT) <= 1000, "ENTRY_TEXT must be 1-1000 characters"
+def main():
+    assert 1 <= len(ENTRY_TEXT) <= 1000
     output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "entry.txt").write_text(ENTRY_TEXT, encoding="utf-8")
