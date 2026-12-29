@@ -15,6 +15,7 @@ Not finished: day 2 of 3 is next."""
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY_TEXT) <= 1000, "ENTRY_TEXT must be 1-1000 characters"
     output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "entry.txt").write_text(ENTRY_TEXT, encoding="utf-8")
@@ -22,3 +23,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    print(f"Wrote entry.txt ({len(ENTRY_TEXT)} chars)")
