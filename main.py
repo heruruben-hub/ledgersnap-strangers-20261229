@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LedgerSnap — Strangers Build Log, day 1 entry.
+"""LedgerSnap — Strangers Build Log, day 1 of 3 entry.
 
 Writes the stamped day-1 build-log text to entry.txt in OUTPUT_DIR
 (default /output).
